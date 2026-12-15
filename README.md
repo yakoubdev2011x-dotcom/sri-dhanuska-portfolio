@@ -1,11 +1,10 @@
-
-# Sri Dhanuska SJ – Portfolio
+# Yakoubdev YDY– Portfolio
 
 Welcome to my personal portfolio!
 
 ## Live Portfolio
 
-🌐 [Visit My Portfolio](https://sri-dhanuska-portfolio.onrender.com)
+🌐 [Visit My Portfolio](https://yakoubdev2011x-dotcom.github.io/sri-dhanuska-portfolio/)
 
 ## Technologies Used
 - HTML
@@ -13,4 +12,4 @@ Welcome to my personal portfolio!
 - JavaScript
 
 ## Connect With Me
-- GitHub: https://github.com/sridhanuska-sj
+- GitHub: https://github.com/yakoubdev2011x-dotcom
